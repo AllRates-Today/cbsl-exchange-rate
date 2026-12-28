@@ -32,68 +32,74 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Central Bank of Sri Lanka — 54 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-28 by Central Bank of Sri Lanka — 71 rates, first 60 shown. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | LKR | indicative | 90.7977 |
-| AUD | LKR | indicative | 217.2086 |
-| BDT | LKR | indicative | 2.6727 |
-| BHD | LKR | indicative | 884.4981 |
-| BND | LKR | indicative | 256.6767 |
-| BRL | LKR | indicative | 59.0339 |
-| CAD | LKR | indicative | 232.3718 |
-| CHF | LKR | indicative | 386.0401 |
-| CNH | LKR | indicative | 49.8237 |
-| CNY | LKR | indicative | 49.8446 |
-| CZK | LKR | indicative | 14.5775 |
-| DKK | LKR | indicative | 47.7028 |
-| EGP | LKR | indicative | 6.1852 |
-| EUR | LKR | indicative | 356.6116 |
-| GBP | LKR | indicative | 426.0796 |
-| GHS | LKR | indicative | 27.8234 |
-| HKD | LKR | indicative | 42.5584 |
-| HUF | LKR | indicative | 0.9737 |
+| AED | LKR | indicative | 90.8176 |
+| AUD | LKR | buy | 211.6309 |
+| AUD | LKR | indicative | 216.6891 |
+| AUD | LKR | sell | 221.7861 |
+| BDT | LKR | indicative | 2.6651 |
+| BHD | LKR | indicative | 884.6685 |
+| BND | LKR | indicative | 256.5947 |
+| BRL | LKR | indicative | 59.0646 |
+| CAD | LKR | buy | 228.0633 |
+| CAD | LKR | indicative | 232.4713 |
+| CAD | LKR | sell | 236.7947 |
+| CHF | LKR | buy | 378.3909 |
+| CHF | LKR | indicative | 386.6169 |
+| CHF | LKR | sell | 394.6405 |
+| CNH | LKR | indicative | 49.8875 |
+| CNY | LKR | buy | 48.6644 |
+| CNY | LKR | indicative | 49.904 |
+| CNY | LKR | sell | 51.2175 |
+| CZK | LKR | indicative | 14.5771 |
+| DKK | LKR | indicative | 47.7065 |
+| EGP | LKR | indicative | 6.1935 |
+| EUR | LKR | buy | 350.14 |
+| EUR | LKR | indicative | 356.5896 |
+| EUR | LKR | sell | 363.054 |
+| GBP | LKR | buy | 419.1287 |
+| GBP | LKR | indicative | 426.1063 |
+| GBP | LKR | sell | 433.2692 |
+| GHS | LKR | indicative | 27.8497 |
+| HKD | LKR | indicative | 42.5644 |
+| HUF | LKR | indicative | 0.9754 |
 | IDR | LKR | indicative | 0.0181 |
-| INR | LKR | indicative | 3.5919 |
-| JOD | LKR | indicative | 470.3145 |
-| JPY | LKR | indicative | 2.0617 |
-| KES | LKR | indicative | 2.563 |
-| KRW | LKR | indicative | 0.25 |
-| KWD | LKR | indicative | 1066.2446 |
-| MMK | LKR | indicative | 0.1587 |
-| MOP | LKR | indicative | 41.3187 |
-| MUR | LKR | indicative | 7.0287 |
-| MVR | LKR | indicative | 21.6016 |
-| MYR | LKR | indicative | 80.3421 |
-| NGN | LKR | indicative | 0.2383 |
-| NOK | LKR | indicative | 33.5692 |
-| NPR | LKR | indicative | 2.2458 |
-| NZD | LKR | indicative | 179.5564 |
-| OMR | LKR | indicative | 866.2338 |
-| PGK | LKR | indicative | 73.5034 |
-| PHP | LKR | indicative | 5.1965 |
-| PKR | LKR | indicative | 1.2015 |
-| PLN | LKR | indicative | 80.5167 |
-| QAR | LKR | indicative | 91.4826 |
-| RON | LKR | indicative | 66.6587 |
-| RUB | LKR | indicative | 4.0252 |
-| SAR | LKR | indicative | 88.893 |
-| SBD | LKR | indicative | 41.254 |
-| SCR | LKR | indicative | 22.9385 |
-| SEK | LKR | indicative | 31.7895 |
-| SGD | LKR | indicative | 256.6964 |
-| THB | LKR | indicative | 9.7947 |
-| TWD | LKR | indicative | 10.0749 |
-| USD | LKR | indicative | 333.5 |
-| VND | LKR | indicative | 0.0128 |
-| XAU | LKR | indicative | 1209200.965 |
-| ZAR | LKR | indicative | 18.7873 |
-| ZMW | LKR | indicative | 14.6429 |
+| INR | LKR | indicative | 3.5893 |
+| JOD | LKR | indicative | 470.4176 |
+| JPY | LKR | buy | 2.0235 |
+| JPY | LKR | indicative | 2.0583 |
+| JPY | LKR | sell | 2.0968 |
+| KES | LKR | indicative | 2.5673 |
+| KRW | LKR | indicative | 0.2497 |
+| MMK | LKR | indicative | 0.1588 |
+| MOP | LKR | indicative | 41.3247 |
+| MUR | LKR | indicative | 7.0311 |
+| MVR | LKR | indicative | 21.8408 |
+| MYR | LKR | indicative | 80.2823 |
+| NGN | LKR | indicative | 0.2389 |
+| NOK | LKR | indicative | 33.4637 |
+| NPR | LKR | indicative | 2.2476 |
+| NZD | LKR | indicative | 179.2622 |
+| OMR | LKR | indicative | 866.4011 |
+| PGK | LKR | indicative | 73.0525 |
+| PHP | LKR | indicative | 5.1946 |
+| PKR | LKR | indicative | 1.2058 |
+| PLN | LKR | indicative | 80.5927 |
+| QAR | LKR | indicative | 91.4902 |
+| RON | LKR | indicative | 66.6706 |
+| RUB | LKR | indicative | 4.0706 |
+| SAR | LKR | indicative | 88.8699 |
+| SBD | LKR | indicative | 41.2963 |
+| SCR | LKR | indicative | 22.9104 |
+| SEK | LKR | indicative | 31.719 |
+| SGD | LKR | buy | 251.447 |
 
 </details>
 
-Source: [Official rates published by CBSL, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/cbsl/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
+[Full table on the Central Bank of Sri Lanka rates page](https://allratestoday.com/central-bank-rates-api/cbsl/) · Source: [Official rates published by CBSL, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/cbsl/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
