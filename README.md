@@ -32,7 +32,7 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2027-01-01 by Central Bank of Sri Lanka — 72 rates, first 60 shown. Updated 2027-01-01.</summary>
+<summary>Table as text: published 2027-01-01 by Central Bank of Sri Lanka — 73 rates, first 60 shown. Updated 2027-01-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
